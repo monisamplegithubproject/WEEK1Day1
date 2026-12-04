@@ -1,24 +1,23 @@
 //String
-var name = "Monica"
+let name = "Testleaf"
 console.log(name)
 console.log(typeof name)
 
 //Number
-var age = 20
-console.log(age)
-console.log(typeof age)
+let marks = 85
+console.log(marks)
+console.log(typeof marks)
 
 //Boolean
-//(isDisplayed, isClickable)
-var isDisplayed = true
-console.log(isDisplayed)
-console.log(typeof isDisplayed)
+let passed = true
+console.log(passed)
+console.log(typeof passed)
 
 //undefined
-var score
-console.log(typeof score) //because the value is not defined to the variable
+let result
+console.log(typeof result) //because the value is not defined to the variable
 
 //Null
-var course = null
-console.log(course)
-console.log(typeof course)
+let data = null
+console.log(data)
+console.log(typeof data)
